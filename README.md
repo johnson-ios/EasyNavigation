@@ -31,7 +31,7 @@ EasyNavigation helps developers manage navigation without maintaining navigation
 
 1. Open your project in Xcode.
 2. Select **File → Add Package Dependencies**.
-3. Enter your EasyNavigation GitHub repository URL.
+3. Enter your EasyNavigation GitHub repository https://github.com/johnson-ios/EasyNavigation.git
 4. Select the version or branch you want to use.
 5. Click **Add Package**.
 6. Import the package:
